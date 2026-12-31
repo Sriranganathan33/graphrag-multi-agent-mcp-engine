@@ -28,5 +28,3 @@ pytest
 graphrag-mcp demo
 graphrag-mcp serve --port 8000
 ```
-
-See [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md) for the full interview walkthrough and Q&A.
